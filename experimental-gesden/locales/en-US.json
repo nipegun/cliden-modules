@@ -1,0 +1,18 @@
+{
+  "exp_gesden_menu": "Experimental Gesden",
+  "exp_gesden_title": "Experimental Gesden Workbench",
+  "exp_gesden_subtitle": "Incubation area for porting advanced Gesden G5 workflows strictly onto CliDen native app_* tables (zero legacy_* queries) before graduating each feature to Core, Country packs, or Feature modules.",
+  "exp_gesden_banner": "Experimental module: intended for testing and gradual integration. Once a workstream graduates, it moves out of this module into its permanent destination.",
+  "exp_gesden_col_area": "Area",
+  "exp_gesden_col_workstream": "Workstream",
+  "exp_gesden_col_dest": "Graduation Target",
+  "exp_gesden_col_status": "Status",
+  "exp_gesden_col_notes": "Notes",
+  "exp_gesden_status_pending": "Pending",
+  "exp_gesden_status_in_progress": "In Progress",
+  "exp_gesden_status_ready_to_graduate": "Ready to Graduate",
+  "exp_gesden_status_graduated": "Graduated",
+  "exp_gesden_update_btn": "Update",
+  "exp_gesden_saved": "Workstream status updated.",
+  "exp_gesden_subroute_placeholder": "This experimental workstream route is scaffolded and ready for native Strategy A implementation."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "country-es-AR",
+  "type": "country",
+  "country_code": "AR",
+  "name": "Argentina (es-AR) — Idioma y Normativa Argentina",
+  "version": "1.0.0",
+  "min_core_version": "1.0.0",
+  "default_locale": "es-AR",
+  "namespace": "CliDenModules\\CountryEsAr",
+  "entry_class": "CliDenModules\\CountryEsAr\\CountryEsArModule",
+  "settings_defaults": {
+    "clinic.currency": "ARS",
+    "clinic.timezone": "America/Argentina/Buenos_Aires",
+    "clinic.default_locale": "es-AR",
+    "country.active_module": "country-es-AR",
+    "country.tax_id_label": "DNI / CUIT / CUIL"
+  }
+}

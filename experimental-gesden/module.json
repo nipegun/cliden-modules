@@ -1,0 +1,11 @@
+{
+  "id": "experimental-gesden",
+  "type": "experimental",
+  "stability": "experimental",
+  "name": "Experimental Gesden Workbench (Incubator)",
+  "version": "0.1.0-exp",
+  "min_core_version": "1.0.0",
+  "namespace": "CliDenModules\\ExperimentalGesden",
+  "entry_class": "CliDenModules\\ExperimentalGesden\\ExperimentalGesdenModule",
+  "description": "Incubation module for porting advanced Gesden G5 workflows onto CliDen native app_* tables before graduating them to Core, Country packs, or standalone Feature modules."
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/nipegun/cliden-modules",
+  "modules": [
+    {
+      "id": "country-es-ES",
+      "type": "country",
+      "stability": "stable",
+      "country_code": "ES",
+      "name": "Spain (es-ES) — Spanish Language & Regulatory Pack",
+      "version": "1.0.0",
+      "default_locale": "es-ES",
+      "currency": "EUR",
+      "description": "Installs Spanish (es-ES), 52 Spanish provinces, NIF/NIE/CIF validation, RGPD/LOPDGDD consent tracking, Modelo 347 and VeriFactu (RD 1007/2023) chain verification."
+    },
+    {
+      "id": "country-es-AR",
+      "type": "country",
+      "stability": "stable",
+      "country_code": "AR",
+      "name": "Argentina (es-AR) — Argentine Spanish & Regulatory Pack",
+      "version": "1.0.0",
+      "default_locale": "es-AR",
+      "currency": "ARS",
+      "description": "Installs Argentine Spanish (es-AR), 24 jurisdictions, CUIT/CUIL validation, ARCA/AFIP sales ledger, Obras Sociales / Prepagas directory and Ley 25.326 compliance."
+    },
+    {
+      "id": "importer-gesden",
+      "type": "importer",
+      "stability": "stable",
+      "name": "Gesden G5 Backup Importer",
+      "version": "1.0.0",
+      "description": "Imports any Gesden G5 database backup (.bak via SQL Server helper or extracted SQL/MariaDB dump) directly into CliDen's native app_* tables."
+    },
+    {
+      "id": "experimental-gesden",
+      "type": "experimental",
+      "stability": "experimental",
+      "name": "Experimental Gesden Workbench (Incubator)",
+      "version": "0.1.0-exp",
+      "description": "Incubation workspace for porting advanced Gesden G5 workflows onto CliDen native app_* tables before graduating them to Core, Country packs, or standalone Feature modules."
+    }
+  ]
+}

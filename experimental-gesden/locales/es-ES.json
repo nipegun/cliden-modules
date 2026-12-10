@@ -1,0 +1,18 @@
+{
+  "exp_gesden_menu": "Gesden Experimental",
+  "exp_gesden_title": "Banco de Pruebas Gesden Experimental",
+  "exp_gesden_subtitle": "Área de incubación para portar flujos avanzados de Gesden G5 estrictamente sobre tablas nativas app_* (cero consultas legacy_*) antes de graduarlos al núcleo, módulos de país o módulos feature-*.",
+  "exp_gesden_banner": "Módulo experimental: diseñado para pruebas e integración gradual. Cuando un bloque madura, sale de este módulo hacia su destino definitivo.",
+  "exp_gesden_col_area": "Área",
+  "exp_gesden_col_workstream": "Bloque funcional",
+  "exp_gesden_col_dest": "Destino de graduación",
+  "exp_gesden_col_status": "Estado",
+  "exp_gesden_col_notes": "Notas",
+  "exp_gesden_status_pending": "Pendiente",
+  "exp_gesden_status_in_progress": "En progreso",
+  "exp_gesden_status_ready_to_graduate": "Listo para graduar",
+  "exp_gesden_status_graduated": "Graduado",
+  "exp_gesden_update_btn": "Actualizar",
+  "exp_gesden_saved": "Estado del bloque actualizado.",
+  "exp_gesden_subroute_placeholder": "Esta ruta experimental está preparada como esqueleto para implementar pantallas nativas (Estrategia A)."
+}

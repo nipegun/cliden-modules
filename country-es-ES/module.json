@@ -1,0 +1,18 @@
+{
+  "id": "country-es-ES",
+  "type": "country",
+  "country_code": "ES",
+  "name": "España (es-ES) — Idioma y Normativa Española",
+  "version": "1.0.0",
+  "min_core_version": "1.0.0",
+  "default_locale": "es-ES",
+  "namespace": "CliDenModules\\CountryEsEs",
+  "entry_class": "CliDenModules\\CountryEsEs\\CountryEsEsModule",
+  "settings_defaults": {
+    "clinic.currency": "EUR",
+    "clinic.timezone": "Europe/Madrid",
+    "clinic.default_locale": "es-ES",
+    "country.active_module": "country-es-ES",
+    "country.tax_id_label": "NIF / NIE / CIF"
+  }
+}

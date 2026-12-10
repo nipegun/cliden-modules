@@ -1,0 +1,10 @@
+{
+  "id": "importer-gesden",
+  "type": "importer",
+  "name": "Gesden G5 Backup Importer",
+  "version": "1.0.0",
+  "min_core_version": "1.0.0",
+  "namespace": "CliDenModules\\ImporterGesden",
+  "entry_class": "CliDenModules\\ImporterGesden\\GesdenImporterModule",
+  "description": "Imports Gesden G5 clinic backups into CliDen native tables without legacy schema coupling."
+}
